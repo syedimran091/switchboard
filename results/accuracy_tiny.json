@@ -1,0 +1,45 @@
+{
+  "model": "tiny",
+  "messages_per_company": 100,
+  "rows": [
+    {
+      "setup": "base model",
+      "correct": 0.0,
+      "prompt_tokens": 171,
+      "per_company": {
+        "northwind": 0.0,
+        "kirana": 0.0,
+        "medico": 0.0,
+        "voltix": 0.0,
+        "saffron": 0.0,
+        "atlas": 0.0
+      }
+    },
+    {
+      "setup": "own adapter",
+      "correct": 0.86,
+      "prompt_tokens": 171,
+      "per_company": {
+        "northwind": 0.92,
+        "kirana": 0.77,
+        "medico": 0.69,
+        "voltix": 0.93,
+        "saffron": 0.94,
+        "atlas": 0.91
+      }
+    },
+    {
+      "setup": "another company's adapter",
+      "correct": 0.0,
+      "prompt_tokens": 171,
+      "per_company": {
+        "northwind": 0.0,
+        "kirana": 0.0,
+        "medico": 0.0,
+        "voltix": 0.0,
+        "saffron": 0.0,
+        "atlas": 0.0
+      }
+    }
+  ]
+}

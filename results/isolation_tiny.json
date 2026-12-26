@@ -1,0 +1,30 @@
+{
+  "model": "tiny",
+  "requests": 600,
+  "rows": [
+    {
+      "load": "shared template",
+      "adapter_in_key": true,
+      "correct": 0.8883333333333333,
+      "changed": 0.0
+    },
+    {
+      "load": "shared template",
+      "adapter_in_key": false,
+      "correct": 0.8783333333333333,
+      "changed": 0.016666666666666666
+    },
+    {
+      "load": "same message",
+      "adapter_in_key": true,
+      "correct": 0.86,
+      "changed": 0.0
+    },
+    {
+      "load": "same message",
+      "adapter_in_key": false,
+      "correct": 0.7133333333333334,
+      "changed": 0.20833333333333334
+    }
+  ]
+}

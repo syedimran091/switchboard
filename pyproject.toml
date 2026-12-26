@@ -1,0 +1,31 @@
+[project]
+name = "switchboard"
+version = "0.1.0"
+description = "A small LLM inference engine that serves many LoRA fine-tunes from one base model, in the same batch"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["torch>=2.4", "transformers>=4.56", "tokenizers", "safetensors", "fastapi", "uvicorn", "pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest", "peft", "httpx", "ruff"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["switchboard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["E501"]
+"bench/*" = ["E501"]
